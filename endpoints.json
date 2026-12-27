@@ -1,0 +1,4 @@
+[
+  {"method": "GET", "path": "/api/monitor", "label": "Errors and slow pages", "description": "What happened in the last 7 days, needs a login.", "expect_status": 401},
+  {"method": "GET", "path": "/admin/monitor", "label": "Monitor page", "description": "The same as a page, needs a login.", "expect_status": 401}
+]
