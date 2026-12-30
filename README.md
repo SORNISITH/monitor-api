@@ -1,5 +1,7 @@
 # monitor-api: Errors and slow pages
 
+**[Example](https://sornisith.github.io/example/monitor-api)**
+
 Shows what goes wrong in your app: errors from the log, counted by message, and how fast every page is. Data stays in your own database, old data is deleted by itself.
 
 ![monitor-api](screenshot.png)
